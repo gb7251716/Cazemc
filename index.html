@@ -3,7 +3,8 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="color-scheme" content="dark"> <title>CAZEMC Network | Season 1 Active</title>
+    <meta name="color-scheme" content="dark">
+    <title>CAZEMC Network | Season 1 Active</title>
     <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&family=Righteous&display=swap" rel="stylesheet">
 
     <style>
@@ -58,7 +59,6 @@
         @keyframes floatLogo { 0% { transform: translateY(0px); } 50% { transform: translateY(-5px); } 100% { transform: translateY(0px); } }
         .logo-text { font-family: 'Righteous', cursive; font-size: 28px; color: #fff; letter-spacing: 1px;}
         
-        /* Desktop Navigation Links */
         .nav-links { display: flex; align-items: center; }
         .nav-links a { 
             color: #ccc; text-decoration: none; margin: 0 15px; 
@@ -66,13 +66,7 @@
         }
         .nav-links a:hover { color: #ffaa00; text-shadow: 0 0 8px #ffaa00; }
         
-        /* Store Button + Menu Container */
-        .header-right {
-            display: flex;
-            align-items: center;
-            gap: 20px;
-            z-index: 1001;
-        }
+        .header-right { display: flex; align-items: center; gap: 20px; z-index: 1001; }
 
         .store-btn {
             background: linear-gradient(45deg, #ffaa00, #ff7700); color: #000; padding: 10px 25px; border-radius: 5px; text-decoration: none;
@@ -81,26 +75,24 @@
         }
         .store-btn:hover { background: #ff7700; transform: scale(1.05); }
 
-        /* Hamburger Icon (Hidden on Desktop) */
-        .menu-toggle {
-            display: none; flex-direction: column; gap: 5px; cursor: pointer;
-        }
+        .menu-toggle { display: none; flex-direction: column; gap: 5px; cursor: pointer; }
         .menu-toggle span {
-            width: 25px; height: 3px; 
-            background-color: #ffaa00; 
-            border-radius: 2px; transition: all 0.3s ease-in-out;
+            width: 25px; height: 3px; background-color: #ffaa00; border-radius: 2px; transition: all 0.3s ease-in-out;
             box-shadow: 0 0 5px rgba(255,170,0,0.5);
         }
 
-        /* === SCROLL ANIMATIONS (Reliable Custom CSS) === */
-        .hidden {
-            opacity: 0; transform: translateY(50px);
-            transition: all 0.8s cubic-bezier(0.5, 0, 0, 1);
-        }
+        /* === SCROLL ANIMATIONS === */
+        .hidden { opacity: 0; transform: translateY(50px); transition: all 0.8s cubic-bezier(0.5, 0, 0, 1); }
         .show { opacity: 1; transform: translateY(0); }
 
-        /* === HERO SECTION === */
-        .hero { min-height: 100vh; display: flex; flex-direction: column; justify-content: center; align-items: center; text-align: center; padding: 120px 20px 50px;}
+        /* === HERO SECTION (GAP 100% FIXED) === */
+        .hero { 
+            display: flex; flex-direction: column; align-items: center; 
+            text-align: center; 
+            padding: 180px 20px 60px; /* Top padding 180px (navbar ke liye), bottom 60px */
+            /* Height hata di taaki content apne hisaab se jagah le */
+        }
+        
         .season-badge { background: rgba(255, 170, 0, 0.1); border: 1px solid #ffaa00; color: #ffaa00; padding: 8px 20px; border-radius: 30px; font-weight: 800; font-size: 14px; letter-spacing: 2px; margin-bottom: 25px; box-shadow: 0 0 15px rgba(255,170,0,0.2); }
         .server-status { background: rgba(0, 0, 0, 0.5); border: 1px solid rgba(255,255,255,0.1); padding: 12px 25px; border-radius: 12px; margin-bottom: 30px; display: flex; align-items: center; gap: 12px; font-family: 'Righteous', cursive; font-size: 18px; color: #ddd; box-shadow: 0 5px 15px rgba(0,0,0,0.5); }
         .status-dot { width: 14px; height: 14px; background: #ff5555; border-radius: 50%; box-shadow: 0 0 10px #ff5555; animation: blink 1.5s infinite alternate; }
@@ -119,8 +111,12 @@
         .store-hero-btn { background: linear-gradient(45deg, #ffaa00, #ff7700); color: #000; font-weight: 800; border: 1px solid #ffaa00; box-shadow: 0 0 20px rgba(255, 170, 0, 0.5); }
         .store-hero-btn:hover { transform: translateY(-3px) scale(1.05); box-shadow: 0 0 35px rgba(255, 170, 0, 0.8); }
 
-        /* === SECTION TITLES === */
-        .title { font-family: 'Righteous', cursive; text-align: center; font-size: 45px; margin: 100px 0 50px; color: #fff; text-shadow: 0 0 15px rgba(255,255,255,0.2);}
+        /* === SECTION TITLES (GAP FIXED HERE TOO) === */
+        .title { 
+            font-family: 'Righteous', cursive; text-align: center; font-size: 45px; 
+            margin: 60px 0 40px; /* Upar ka margin 100px se kam karke 60px kar diya */
+            color: #fff; text-shadow: 0 0 15px rgba(255,255,255,0.2);
+        }
         .title span { color: #ffaa00; }
 
         /* === GRID CONTAINERS === */
@@ -146,7 +142,7 @@
         .faq-box p { color: #bbb; font-size: 16px; line-height: 1.6; }
 
         /* === FOOTER === */
-        footer { text-align: center; padding: 50px 20px; background: #08090d; margin-top: 100px; border-top: 2px solid rgba(255, 170, 0, 0.2); font-size: 14px; color: #666; }
+        footer { text-align: center; padding: 50px 20px; background: #08090d; margin-top: 80px; border-top: 2px solid rgba(255, 170, 0, 0.2); font-size: 14px; color: #666; }
         footer span { color: #ffaa00; font-family: 'Righteous', cursive; font-size: 18px;}
 
         /* =========================================
@@ -156,37 +152,17 @@
             header { padding: 12px 20px; }
             
             .nav-links {
-                position: absolute;
-                top: 70px;
-                left: 0;
-                flex-direction: column;
-                background: rgba(13, 14, 21, 0.98);
-                width: 100%;
-                text-align: center;
-                padding: 20px 0;
-                border-bottom: 2px solid rgba(255, 170, 0, 0.4);
-                
-                /* Smooth Dropdown Animation */
-                opacity: 0;
-                visibility: hidden;
-                transform: translateY(-20px);
-                transition: all 0.4s ease-in-out;
+                position: absolute; top: 70px; left: 0; flex-direction: column;
+                background: rgba(13, 14, 21, 0.98); width: 100%; text-align: center;
+                padding: 20px 0; border-bottom: 2px solid rgba(255, 170, 0, 0.4);
+                opacity: 0; visibility: hidden; transform: translateY(-20px); transition: all 0.4s ease-in-out;
             }
-            
-            .nav-links.active {
-                opacity: 1;
-                visibility: visible;
-                transform: translateY(0);
-            }
-
+            .nav-links.active { opacity: 1; visibility: visible; transform: translateY(0); }
             .nav-links a { margin: 15px 0; display: block; font-size: 18px; }
             
-            /* Make Store Button Smaller & Next to Menu */
             .header-right { gap: 15px; }
             .store-btn { padding: 8px 15px; font-size: 14px; margin-left: 0; }
-            
             .menu-toggle { display: flex; }
-
             .menu-toggle.active span:nth-child(1) { transform: translateY(8px) rotate(45deg); }
             .menu-toggle.active span:nth-child(2) { opacity: 0; }
             .menu-toggle.active span:nth-child(3) { transform: translateY(-8px) rotate(-45deg); }
